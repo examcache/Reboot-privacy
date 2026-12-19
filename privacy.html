@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Reboot</title>
+  <style>
+    :root {
+      --canvas: #07080A; --surface: #101216; --border: rgba(255,255,255,0.08);
+      --ink: #F4F2EE; --stone: #9A9893; --gold: #D8B47C;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--canvas); color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.7; padding: 0 20px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 36px 0 64px; }
+    .back { color: var(--gold); text-decoration: none; font-size: 0.9rem; display: inline-block; margin-bottom: 24px; }
+    h1 { font-family: Georgia, serif; font-weight: 400; font-size: 2.2rem; margin-bottom: 8px; }
+    .meta { color: var(--stone); font-size: 0.9rem; margin-bottom: 28px; }
+    h2 { font-size: 1.15rem; color: var(--gold); margin: 28px 0 10px; }
+    p, li { color: var(--stone); font-size: 0.97rem; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    strong { color: var(--ink); }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0 20px; background: var(--surface); border: 1px solid var(--border); }
+    th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); font-size: 0.92rem; }
+    th { color: var(--gold); font-weight: 600; }
+    td { color: var(--stone); }
+    code { color: var(--ink); background: rgba(255,255,255,0.06); padding: 2px 6px; border-radius: 5px; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Back to Reboot</a>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective Date: December 19, 2026 &middot; Developer: Cybtrax &middot; App: Reboot (<code>com.cybtrax.reboot</code>)</p>
+
+    <h2>1. Summary: 100% Local-First &amp; Zero Data Collection</h2>
+    <p><strong>Reboot</strong> is built as a <strong>100% offline, local-first</strong> personal habit-recovery and focus companion.</p>
+    <ul>
+      <li><strong>No Internet Access:</strong> Reboot does not request the <code>INTERNET</code> permission. The app cannot transmit data off your device.</li>
+      <li><strong>No Accounts or Cloud Sync:</strong> No registration, login, email, or phone number is required.</li>
+      <li><strong>No Analytics, Ads, or Third-Party SDKs:</strong> Zero advertising SDKs, behavioral trackers, or telemetry.</li>
+      <li><strong>No Cloud Backup (<code>allowBackup="false"</code>):</strong> Android cloud backup is disabled so your private logs never leave your device.</li>
+    </ul>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <ul>
+      <li><strong>Streak &amp; Progress Data:</strong> Streak timestamps, goal target, daily check-ins, and milestone notification history in local SQLite/DataStore.</li>
+      <li><strong>Personal Reflections &amp; Logs:</strong> Optional "Why" tags, personal manifesto, "If-Then" action plans, mood/energy check-ins, urge logs, and optional notes.</li>
+      <li><strong>Optional 15-Second Voice Anchor:</strong> Saved strictly in private internal storage (<code>filesDir/anchors/</code>), never uploaded or indexed in public media galleries.</li>
+      <li><strong>Optional PIN Lock:</strong> Stored locally as a salted PBKDF2-SHA256 hash—never in plain text.</li>
+    </ul>
+
+    <h2>3. Android Permissions</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><code>POST_NOTIFICATIONS</code></td><td>Delivers optional hourly, daily, weekly, monthly, and shield notifications locally.</td></tr>
+        <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>Reschedules local milestone alarms after device reboot.</td></tr>
+        <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>Delivers scheduled milestone alerts on time (falls back to inexact alarms if not granted).</td></tr>
+        <tr><td><code>VIBRATE</code></td><td>Subtle haptics for 4-7-8 breathing and Hold-to-Commit interactions.</td></tr>
+        <tr><td><code>USE_BIOMETRIC</code></td><td>Device-handled fingerprint/face unlock for the dashboard.</td></tr>
+        <tr><td><code>RECORD_AUDIO</code></td><td>Requested only if you tap Record (15s) to save a private local Voice Anchor.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>4. Your Control, Export &amp; Deletion</h2>
+    <p>You can export your data as JSON anytime via <strong>Settings &rarr; Voice Anchor &amp; Backup</strong>, delete your Voice Anchor anytime, or uninstall Reboot to permanently erase all local data.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Reboot is intended for individuals aged <strong>18 and older</strong>. Because no personal data is collected or transmitted, we never knowingly collect information from children.</p>
+
+    <h2>6. Contact</h2>
+    <p>For privacy questions, contact: <strong>support@cybtrax.com</strong></p>
+  </div>
+</body>
+</html>
